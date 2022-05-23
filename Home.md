@@ -1,1 +1,1 @@
-Welcome to the vinorep wiki! Fate is **Supreme Power**
+Welcome to the vinorep wiki! Fate is **Supreme Power**.
